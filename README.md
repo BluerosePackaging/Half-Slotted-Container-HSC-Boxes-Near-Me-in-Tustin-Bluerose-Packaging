@@ -1,4 +1,4 @@
-# Half Slotted Container (HSC) Boxes Near Me in Tustin | Bluerose Packaging
+## Half Slotted Container (HSC) Boxes Near Me in Tustin | Bluerose Packaging
 
 Packaging requirements are not always the same for every product. Some items need to remain easily accessible during storage, assembly, or order fulfillment, while still requiring dependable protection during handling and transportation. Half Slotted Container (HSC) boxes provide a practical solution by combining the strength of corrugated packaging with an open-top design that allows products to be placed into or removed from the box quickly.
 
